@@ -11,7 +11,7 @@ public class Client {
         this.nome = nome;
     }
     int connetti(String nomeServer,int portaServer){
-
+return 0;
     }
 
     void scrivi(){}
