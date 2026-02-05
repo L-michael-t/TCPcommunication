@@ -1,4 +1,6 @@
-public class Main {
+package server;
+
+public class MainServer {
     public static void main(String[] args) {
         System.out.printf("Hello and welcome!");
 
